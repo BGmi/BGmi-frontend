@@ -32,8 +32,8 @@
   "license": "MIT",
   "dependencies": {
     "@chakra-ui/react": "^2.10.9",
-    "@emotion/react": "^11.10.6",
-    "@emotion/styled": "^11.10.6",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
     "@generouted/react-router": "^1.18.4",
     "chakra-react-select": "^4.10.1",
     "cookies-next": "^2.1.2",
